@@ -106,6 +106,17 @@ Lima drone lepas landas dari posisi acak dan membentuk formasi V aerodinamis den
 
 ---
 
+## Tim Pembuat & Pembagian Tugas
+
+**Laboratorium Robotika dan Embedded System (RES) — Universitas Brawijaya**
+
+| Nama | Bidang / Tugas Utama | Skrip & Fungsi Terkait |
+| :--- | :--- | :--- |
+| **Syarief Choirul Anwar** | **Consensus Control (1D):** Perancangan topologi komunikasi (*Disconnected*, *Connected Undirected*, dan *Directed Leader-Follower*), pemodelan dinamika konsensus, serta analisis konvergensi ketinggian 6 drone. | `01_consensus_1d/compare_consensus_cases.m`, `functions/consensus_dynamics.m` |
+| **Keirio Omar Attallah** | **Formation Control (2D):** Perbandingan *Weak* vs. *Strong Formation Control* (formasi persegi 4 drone), demonstrasi formasi V 5 drone (*Leader-Follower*), animasi lintasan, serta evaluasi kurva *Formation Error*. | `02_formation_2d/compare_weak_vs_strong.m`, `02_formation_2d/demo_drone_v_formation.m`, `functions/formation_dynamics.m` |
+
+---
+
 ## Lisensi
 
 Proyek ini dirilis untuk keperluan edukasi, riset, dan *showcase* rekayasa sistem kendali menggunakan MATLAB.
