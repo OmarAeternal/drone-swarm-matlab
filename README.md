@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="assets/logos/logo_ub.png" alt="Universitas Brawijaya" height="80" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/logos/logo_matlab.png" alt="MATLAB" height="75" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/logos/logo_res.png" alt="Laboratorium Robotika dan Embedded System (RES)" height="85" />
+</p>
+
 # Kendali Terdistribusi Drone Swarm dengan MATLAB (Consensus & Formation Control)
 
 ![Animasi Formasi V 5-Drone Swarm](assets/drone_v_formation.gif)
